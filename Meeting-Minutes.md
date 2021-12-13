@@ -110,6 +110,8 @@
 
 * Zach
   * Continued work on backend functions
+  * Added API Endpoint for Profile page
+  * Refactored database structure to accommodate user location changes
 
 # 11/17/2021
 * Ian
@@ -138,3 +140,45 @@
 
 * Shafi
   * Added "Sort by Service" function by adding implementing 'Layers' into the leaflet map
+
+# 11/30/2021
+## Sprint 2 review and Sprint 3 plans
+* Issues
+  * Profile page was not complete on time, needed to be pushed to sprint 3
+  * similar issues of not communicating to rest of group when assistance is needed, however was improved from before.
+
+* Goals going forward
+  * Improve communications between members
+  * Finish the profile page
+  * Finish the last functions of the project
+
+* Starting tasks for Sprint 3
+  * Ian: Profile page
+  * John: Logout Functionality
+  * Shafi: Table of outages, Location Search, format info in each popup
+  * Aaron: Focus on Styling entire site
+  * Zach: Complete all API endpoints needed for the rest of the project
+
+# 12/06/2021
+* Ian
+  * Completed Profile page, needs to make pull request
+
+* John
+  * Completed Logout functionality
+  * Added conditional rendering of Nav Bar for profile page button
+
+* Aaron
+  * Completed Styling
+
+* Shafi
+  * Added table of count of outages in each service type
+  * Table is sortable
+  * Added refresh when Extend and Close button are pressed
+
+* Zach
+  * Added Password Reset functionality and corresponding API endpoint
+  * Resolved a bug with how the date is stored in the Database
+
+
+
+
