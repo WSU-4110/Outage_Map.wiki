@@ -1,1 +1,1 @@
-Welcome to the Outage_Map wiki!
+The Outage Map allows users across the globe to report outages of various service types. These services include Streaming, Internet, Power, Websites, Cable, and Gaming Platforms. Outages reported by users are displayed on a map using various icons that are clickable, displaying more information about a specific outage.
