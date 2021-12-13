@@ -73,7 +73,7 @@
     * Fully understand the Git commands to be used
 
 # 11/03/2021
-### Overview of Sprint 2
+## Overview of Sprint 2
 
 * Starting tasks for the start of this sprint
   * Ian: Profile page
@@ -112,3 +112,29 @@
   * Continued work on backend functions
 
 # 11/17/2021
+* Ian
+  * Still having trouble with rendering the profile page
+
+* John
+  * Completed close outage button and functionality
+
+* Aaron
+  * Working on styling entire page
+  * Modified the styling of various buttons on the page (report button and Nav Bar)
+
+* Shafi
+  * Looking into how to add "sort by service" function for the map
+  * Added custom icons for each outage type
+
+# 11/24/2021
+* Ian
+  * Still having trouble with rendering the profile page
+
+* John
+  * Completed all Sprint Assignments
+
+* Aaron
+  * Completed Styling of page
+
+* Shafi
+  * Added "Sort by Service" function by adding implementing 'Layers' into the leaflet map
