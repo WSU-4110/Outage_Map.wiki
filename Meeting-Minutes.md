@@ -179,6 +179,15 @@
   * Added Password Reset functionality and corresponding API endpoint
   * Resolved a bug with how the date is stored in the Database
 
+# 12/12/2021
+## Sprint 3 Review
+
+* All requirements have been met for the project
+
+* Possible improvements
+  * Add clustering method for outages of like service types to prevent too much overlap of icons
+  * Add Email Authentication for password reset
+
 
 
 
