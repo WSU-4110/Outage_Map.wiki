@@ -1,5 +1,5 @@
 # What is working
-* 1 backend developer and 4 frontend developers do seem ideal for this project.
+* 1 backend developer and 4 frontend developers does seem ideal for this project.
 * requirements for the sprint were completed.
 
 # What needs to be improves
