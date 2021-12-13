@@ -55,3 +55,60 @@
 * Shafi
   * Working on redirecting from page to page
   * Will work with Zach to complete api connections
+
+# 10/27/2021
+
+## Sprint 1 review
+
+* Issues
+  * lack of communication between members
+  * encountered issues not communicated to rest of group when assitance is needed
+  * Use of Git was not up to standard
+  * Not understanding Git will cause issues in future sprints
+
+* Goals going forward
+  * Improve communications between members
+  * Be more open toward asking questions when needed
+  * Follow a more uniform programming style
+    * Fully understand the Git commands to be used
+
+# 11/03/2021
+### Overview of Sprint 2
+
+* Starting tasks for the start of this sprint
+  * Ian: Profile page
+  * John: Close Outages
+  * Shafi: Report Outage
+  * Aaron: Focus on Styling entire site
+  * Zach: Continue working backend functions
+
+* Decided functional React components for rest of development
+
+* plan on completing development by 14 LATEST 1
+
+# 11/10/2021
+* Ian
+  * Working on Profile page
+  * testing on separate react editor online
+  * issues with components rendering
+  * Will need to change to function component
+
+* John
+  * Almost done with close outage feature
+  * Buttons conditionally renders
+  * Need to add backend function to update database 
+
+* Aaron
+  * Working on styling entire page
+  * Added uniform styling to log in and signup
+
+* Shafi
+  * updated how users locations is retrieved
+  * Now using browser location api to retrieve coordinates, and then offset them
+  * Completed report outage functionality
+  * explained persistent login to store user data
+
+* Zach
+  * Continued work on backend functions
+
+# 11/17/2021
