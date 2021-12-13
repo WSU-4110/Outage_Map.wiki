@@ -1,21 +1,21 @@
-Shafi Kamal
+# Shafi Kamal
 * Complete report outage functionality of page
 * Add sorting functions for the map
 * Add method for differentiating outage types on the map
 * Refactoring how user locations are stored on the site
 
-Zach Patrignani
+# Zach Patrignani
 * API endpoints for Close and Report outages
 * API endpoints for Profile page
 * Password Hashing
 * Persistent Login 
 
-Aaron Imam
+# Aaron Imam
 * Focus on styling the entire page
 * Utilize Bootstrap CSS
 
-Ian Wixson
+# Ian Wixson
 * Complete Profile page
 
-John Liu
+# John Liu
 * Implement buttons for Extend and Closing outages
