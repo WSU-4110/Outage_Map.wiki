@@ -1,0 +1,7 @@
+# What is working
+* 1 backend developer and 4 frontend developers do seem ideal for this project.
+* requirements for the sprint were completed.
+
+# What needs to be improves
+* Greatly need to improve communication between members, members need to ask for help when stuck.
+* The team needs to also improve on their use of Git to limit conflicts.
